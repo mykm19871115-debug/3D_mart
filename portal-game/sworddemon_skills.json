@@ -1,0 +1,435 @@
+{
+ "_설명": "검마 수치. 시간 ms, 거리 px, 속도 px/초, mul 공격력 배수, cd 초, lv 해금 레벨. movement=이동, blood: bleed 출혈 중첩, leech 흡혈 비율, detonate 기폭(중첩당 추가 배수), perBleed 중첩당 추가 피해, critBleed 출혈 적 치명 확률 +%",
+ "colors": {
+  "main": "#DC2626",
+  "light": "#EF4444",
+  "pale": "#FDA4AF",
+  "dark": "#7E22CE"
+ },
+ "palette": "blood",
+ "passive": {
+  "name": "혈마의 갈증",
+  "maxBleed": 5,
+  "bleedTime": 4000,
+  "bleedMul": 0.12,
+  "leech": 0.08,
+  "burst": 0.65
+ },
+ "comboWindow": 700,
+ "combo": [
+  {
+   "name": "혈기 횡참",
+   "mul": 0.9,
+   "step": 18,
+   "box": {
+    "offsetX": 52,
+    "offsetY": -4,
+    "w": 105,
+    "h": 62
+   },
+   "startup": 80,
+   "active": 90,
+   "recovery": 150,
+   "knock": 60,
+   "blood": {}
+  },
+  {
+   "name": "사선 역혈참",
+   "mul": 1.1,
+   "step": 22,
+   "box": {
+    "offsetX": 58,
+    "offsetY": -6,
+    "w": 118,
+    "h": 72
+   },
+   "startup": 75,
+   "active": 90,
+   "recovery": 155,
+   "knock": 70,
+   "blood": {}
+  },
+  {
+   "name": "진홍 내려베기",
+   "mul": 1.45,
+   "step": 30,
+   "box": {
+    "offsetX": 68,
+    "offsetY": -8,
+    "w": 140,
+    "h": 86
+   },
+   "startup": 105,
+   "active": 110,
+   "recovery": 200,
+   "knock": 120,
+   "blood": {
+    "bleed": 1
+   }
+  }
+ ],
+ "slots": [
+  {
+   "id": "combo",
+   "name": "혈검 3연참",
+   "short": "공격",
+   "lv": 1,
+   "mp": 0,
+   "cd": 0
+  },
+  {
+   "id": "dash",
+   "name": "혈영 일섬",
+   "short": "일섬",
+   "lv": 1,
+   "mp": 16,
+   "cd": 4.5,
+   "startup": 75,
+   "active": 210,
+   "recovery": 120,
+   "movement": {
+    "type": "dash",
+    "distance": 260,
+    "time": 130,
+    "invulnerable": 140,
+    "afterimages": 4
+   },
+   "mul": 1.35,
+   "box": {
+    "offsetX": 130,
+    "offsetY": 0,
+    "w": 270,
+    "h": 78
+   },
+   "burst": {
+    "mul": 0.55,
+    "delay": 120
+   },
+   "blood": {
+    "bleed": 2
+   },
+   "hitstop": 45,
+   "shake": 7
+  },
+  {
+   "id": "blink",
+   "name": "혈무 습격",
+   "short": "습격",
+   "lv": 4,
+   "mp": 20,
+   "cd": 6.5,
+   "startup": 70,
+   "active": 220,
+   "recovery": 120,
+   "movement": {
+    "type": "blink",
+    "distance": 290,
+    "behind": 60,
+    "invulnerable": 200
+   },
+   "mul": 1.65,
+   "hits": 2,
+   "interval": 75,
+   "box": {
+    "offsetX": 48,
+    "offsetY": -2,
+    "w": 130,
+    "h": 88
+   },
+   "blood": {
+    "bleed": 2,
+    "leech": 0.18
+   },
+   "hitstop": 50,
+   "shake": 7
+  },
+  {
+   "id": "rise",
+   "name": "선혈 승천참",
+   "short": "승천",
+   "lv": 7,
+   "mp": 24,
+   "cd": 7.5,
+   "startup": 85,
+   "active": 320,
+   "recovery": 160,
+   "movement": {
+    "type": "rise",
+    "distance": 85,
+    "height": 150,
+    "time": 220
+   },
+   "cancel": 4,
+   "mul": 0.68,
+   "hits": 3,
+   "interval": 75,
+   "box": {
+    "offsetX": 30,
+    "offsetY": -30,
+    "w": 115,
+    "h": 170
+   },
+   "lift": 275,
+   "blood": {
+    "bleed": 1
+   },
+   "hitstop": 32,
+   "shake": 7
+  },
+  {
+   "id": "dive",
+   "name": "혈성 낙하참",
+   "short": "낙하",
+   "lv": 10,
+   "mp": 26,
+   "cd": 8,
+   "startup": 105,
+   "active": 280,
+   "recovery": 180,
+   "movement": {
+    "type": "dive",
+    "distance": 220,
+    "height": 145,
+    "time": 120
+   },
+   "mul": 2.45,
+   "radius": 160,
+   "slam": 400,
+   "stun": 700,
+   "blood": {
+    "bleed": 2,
+    "critBleed": 30
+   },
+   "hitstop": 72,
+   "shake": 11
+  },
+  {
+   "id": "chain",
+   "name": "혈쇄 강탈",
+   "short": "혈쇄",
+   "lv": 13,
+   "mp": 26,
+   "cd": 8.5,
+   "startup": 90,
+   "active": 380,
+   "recovery": 150,
+   "movement": {
+    "type": "chain",
+    "reach": 270,
+    "distance": 210,
+    "time": 100
+   },
+   "pull": {
+    "mul": 0.45,
+    "chains": 3
+   },
+   "mul": 0.75,
+   "hits": 3,
+   "interval": 80,
+   "box": {
+    "offsetX": 58,
+    "offsetY": -2,
+    "w": 135,
+    "h": 90
+   },
+   "blood": {
+    "bleed": 2,
+    "leech": 0.12
+   },
+   "hitstop": 30,
+   "shake": 7
+  },
+  {
+   "id": "whirl",
+   "name": "진홍 선풍참",
+   "short": "선풍",
+   "lv": 16,
+   "mp": 28,
+   "cd": 9,
+   "startup": 80,
+   "active": 440,
+   "recovery": 140,
+   "movement": {
+    "type": "whirl",
+    "distance": 265
+   },
+   "mul": 0.55,
+   "hits": 6,
+   "interval": 70,
+   "box": {
+    "offsetX": 0,
+    "offsetY": -4,
+    "w": 155,
+    "h": 95
+   },
+   "blood": {
+    "bleed": 2
+   },
+   "hitstop": 18,
+   "shake": 6
+  },
+  {
+   "id": "spikes",
+   "name": "혈지검: 가시폭발",
+   "short": "가시",
+   "lv": 19,
+   "mp": 28,
+   "cd": 8.5,
+   "startup": 100,
+   "active": 420,
+   "recovery": 160,
+   "movement": {
+    "type": "step",
+    "distance": 95,
+    "time": 95
+   },
+   "mul": 0.68,
+   "hits": 5,
+   "interval": 70,
+   "first": 82,
+   "gap": 54,
+   "box": {
+    "offsetX": 0,
+    "offsetY": -14,
+    "w": 48,
+    "h": 145
+   },
+   "lift": 190,
+   "blood": {
+    "bleed": 1,
+    "perBleed": 0.12
+   },
+   "hitstop": 32,
+   "shake": 7
+  },
+  {
+   "id": "zigzag",
+   "name": "혈폭 연참: 만개",
+   "short": "만개",
+   "lv": 22,
+   "mp": 34,
+   "cd": 11.5,
+   "startup": 80,
+   "active": 560,
+   "recovery": 170,
+   "movement": {
+    "type": "zigzag",
+    "distance": 300,
+    "passes": 4,
+    "invulnerable": 380,
+    "afterimages": 4
+   },
+   "mul": 0.72,
+   "hits": 4,
+   "interval": 95,
+   "box": {
+    "offsetX": 150,
+    "offsetY": 0,
+    "w": 260,
+    "h": 115
+   },
+   "finish": {
+    "mul": 1.6,
+    "delay": 75,
+    "reach": 420
+   },
+   "blood": {
+    "bleed": 1,
+    "detonate": 0.35
+   },
+   "hitstop": 28,
+   "shake": 10,
+   "finishStop": 75
+  },
+  {
+   "id": "moon",
+   "name": "혈월 대참격",
+   "short": "혈월",
+   "lv": 26,
+   "mp": 32,
+   "cd": 10.5,
+   "startup": 120,
+   "active": 300,
+   "recovery": 170,
+   "movement": {
+    "type": "leap",
+    "distance": 145,
+    "height": 68,
+    "time": 190
+   },
+   "mul": 2.1,
+   "box": {
+    "offsetX": 80,
+    "offsetY": -14,
+    "w": 180,
+    "h": 140
+   },
+   "wave": {
+    "mul": 1.25,
+    "speed": 740,
+    "range": 360,
+    "w": 72,
+    "h": 130
+   },
+   "blood": {
+    "bleed": 2,
+    "leech": 0.15
+   },
+   "hitstop": 68,
+   "shake": 10
+  },
+  {
+   "id": "ult",
+   "name": "혈마강림: 진홍의 심판",
+   "short": "심판",
+   "lv": 30,
+   "mp": 55,
+   "cd": 24,
+   "startup": 120,
+   "active": 1180,
+   "recovery": 250,
+   "invulnerable": 1000,
+   "movement": {
+    "type": "dash",
+    "distance": 260,
+    "time": 120,
+    "afterimages": 4
+   },
+   "dash": {
+    "mul": 1.1,
+    "box": {
+     "offsetX": 0,
+     "offsetY": 0,
+     "w": 130,
+     "h": 95
+    },
+    "bleed": 3
+   },
+   "rain": {
+    "mul": 0.48,
+    "hits": 8,
+    "interval": 65,
+    "first": 170,
+    "radius": 95
+   },
+   "final": {
+    "mul": 3.9,
+    "at": 1010,
+    "box": {
+     "offsetX": 130,
+     "offsetY": -20,
+     "w": 360,
+     "h": 175
+    },
+    "knock": 240
+   },
+   "blood": {
+    "bleed": 1,
+    "leech": 0.2
+   },
+   "dim": 0.5,
+   "hitstop": 115,
+   "shake": 16
+  }
+ ]
+}

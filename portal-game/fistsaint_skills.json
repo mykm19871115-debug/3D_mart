@@ -1,0 +1,414 @@
+{
+ "_설명": "권성 수치. 시간 ms, 거리 px, mul 공격력 배수, cd 초, lv 해금 레벨. movement=이동",
+ "colors": {
+  "main": "#FDE047",
+  "light": "#F59E0B",
+  "pale": "#FFFBEB",
+  "dark": "#B45309"
+ },
+ "palette": "gold",
+ "passive": {
+  "name": "연쇄 보법",
+  "window": 1200,
+  "distance": 0.2,
+  "mul": 0.25
+ },
+ "comboWindow": 680,
+ "combo": [
+  {
+   "name": "좌 스트레이트",
+   "mul": 0.85,
+   "step": 16,
+   "box": {
+    "offsetX": 42,
+    "offsetY": -2,
+    "w": 78,
+    "h": 56
+   },
+   "startup": 65,
+   "active": 80,
+   "recovery": 120,
+   "knock": 40,
+   "act": 0
+  },
+  {
+   "name": "우 훅",
+   "mul": 0.95,
+   "step": 18,
+   "box": {
+    "offsetX": 44,
+    "offsetY": -4,
+    "w": 84,
+    "h": 60
+   },
+   "startup": 65,
+   "active": 80,
+   "recovery": 125,
+   "knock": 45,
+   "act": 1
+  },
+  {
+   "name": "회전 돌려차기",
+   "mul": 1.15,
+   "step": 24,
+   "box": {
+    "offsetX": 50,
+    "offsetY": -4,
+    "w": 98,
+    "h": 66
+   },
+   "startup": 85,
+   "active": 90,
+   "recovery": 140,
+   "knock": 60,
+   "act": 3
+  },
+  {
+   "name": "황금 정권 찌르기",
+   "mul": 1.5,
+   "step": 34,
+   "box": {
+    "offsetX": 58,
+    "offsetY": -2,
+    "w": 115,
+    "h": 70
+   },
+   "startup": 95,
+   "active": 100,
+   "recovery": 190,
+   "knock": 145,
+   "act": 4
+  }
+ ],
+ "slots": [
+  {
+   "id": "combo",
+   "name": "쾌권 4연격",
+   "short": "공격",
+   "lv": 1,
+   "mp": 0,
+   "cd": 0
+  },
+  {
+   "id": "dash",
+   "name": "순보 철산고",
+   "short": "철산고",
+   "lv": 1,
+   "mp": 14,
+   "cd": 4,
+   "startup": 70,
+   "active": 170,
+   "recovery": 110,
+   "movement": {
+    "type": "dash",
+    "distance": 240,
+    "time": 110,
+    "invulnerable": 120,
+    "afterimages": 4
+   },
+   "mul": 1.35,
+   "box": {
+    "offsetX": 20,
+    "offsetY": 0,
+    "w": 110,
+    "h": 76
+   },
+   "stun": 350,
+   "knock": 85,
+   "hitstop": 45,
+   "shake": 7
+  },
+  {
+   "id": "flurry",
+   "name": "백열 난타",
+   "short": "백열",
+   "lv": 4,
+   "mp": 22,
+   "cd": 6.5,
+   "startup": 80,
+   "active": 520,
+   "recovery": 130,
+   "movement": {
+    "type": "push",
+    "distance": 70
+   },
+   "mul": 0.36,
+   "hits": 8,
+   "interval": 55,
+   "box": {
+    "offsetX": 56,
+    "offsetY": -2,
+    "w": 115,
+    "h": 78
+   },
+   "finish": {
+    "mul": 1.1,
+    "delay": 30,
+    "knock": 140,
+    "hitstop": 52
+   },
+   "hitstop": 18,
+   "shake": 6
+  },
+  {
+   "id": "blink",
+   "name": "섬보 배후격",
+   "short": "섬보",
+   "lv": 7,
+   "mp": 20,
+   "cd": 6,
+   "startup": 65,
+   "active": 210,
+   "recovery": 120,
+   "movement": {
+    "type": "blink",
+    "distance": 280,
+    "behind": 58,
+    "invulnerable": 180
+   },
+   "mul": 1.65,
+   "hits": 1,
+   "interval": 0,
+   "box": {
+    "offsetX": 46,
+    "offsetY": -2,
+    "w": 125,
+    "h": 82
+   },
+   "backCrit": 25,
+   "knock": 90,
+   "hitstop": 50,
+   "shake": 7
+  },
+  {
+   "id": "rise",
+   "name": "승룡 패왕권",
+   "short": "승룡",
+   "lv": 10,
+   "mp": 24,
+   "cd": 7.5,
+   "startup": 85,
+   "active": 320,
+   "recovery": 160,
+   "movement": {
+    "type": "rise",
+    "distance": 75,
+    "height": 155,
+    "time": 220
+   },
+   "cancel": 5,
+   "mul": 0.65,
+   "hits": 3,
+   "interval": 75,
+   "box": {
+    "offsetX": 26,
+    "offsetY": -30,
+    "w": 96,
+    "h": 165
+   },
+   "lift": 280,
+   "hitstop": 32,
+   "shake": 7
+  },
+  {
+   "id": "dive",
+   "name": "유성 낙하권",
+   "short": "유성",
+   "lv": 13,
+   "mp": 26,
+   "cd": 8,
+   "startup": 110,
+   "active": 290,
+   "recovery": 180,
+   "movement": {
+    "type": "dive",
+    "distance": 210,
+    "height": 145,
+    "time": 120
+   },
+   "mul": 2.4,
+   "radius": 150,
+   "slam": 420,
+   "stun": 700,
+   "airMul": 0.25,
+   "hitstop": 70,
+   "shake": 11
+  },
+  {
+   "id": "whirl",
+   "name": "질풍 선풍각",
+   "short": "선풍각",
+   "lv": 16,
+   "mp": 26,
+   "cd": 8.5,
+   "startup": 80,
+   "active": 440,
+   "recovery": 140,
+   "movement": {
+    "type": "whirl",
+    "distance": 260,
+    "hover": 24
+   },
+   "mul": 0.52,
+   "hits": 6,
+   "interval": 70,
+   "box": {
+    "offsetX": 0,
+    "offsetY": -4,
+    "w": 130,
+    "h": 90
+   },
+   "lastLift": 160,
+   "hitstop": 16,
+   "shake": 5
+  },
+  {
+   "id": "palm",
+   "name": "발경: 파산장",
+   "short": "파산장",
+   "lv": 19,
+   "mp": 28,
+   "cd": 9,
+   "startup": 120,
+   "active": 180,
+   "recovery": 170,
+   "movement": {
+    "type": "step",
+    "distance": 105,
+    "time": 90
+   },
+   "mul": 2.75,
+   "ignoreDef": 0.35,
+   "box": {
+    "offsetX": 50,
+    "offsetY": -2,
+    "w": 105,
+    "h": 85
+   },
+   "pierce": {
+    "offsetX": 130,
+    "offsetY": -2,
+    "w": 180,
+    "h": 92
+   },
+   "knock": 220,
+   "hitstop": 78,
+   "shake": 11
+  },
+  {
+   "id": "zigzag",
+   "name": "패황 연쇄보: 난무",
+   "short": "난무",
+   "lv": 22,
+   "mp": 34,
+   "cd": 11.5,
+   "startup": 80,
+   "active": 520,
+   "recovery": 160,
+   "movement": {
+    "type": "zigzag",
+    "distance": 290,
+    "passes": 4,
+    "invulnerable": 380,
+    "afterimages": 5
+   },
+   "mul": 0.72,
+   "hits": 4,
+   "interval": 95,
+   "box": {
+    "offsetX": 145,
+    "offsetY": 0,
+    "w": 250,
+    "h": 115
+   },
+   "finish": {
+    "mul": 1.2,
+    "delay": 55
+   },
+   "hitstop": 28,
+   "shake": 8,
+   "finishStop": 58
+  },
+  {
+   "id": "stomp",
+   "name": "금강 쇄지각",
+   "short": "쇄지각",
+   "lv": 26,
+   "mp": 32,
+   "cd": 10.5,
+   "startup": 130,
+   "active": 380,
+   "recovery": 180,
+   "movement": {
+    "type": "leap",
+    "distance": 155,
+    "height": 78,
+    "time": 210
+   },
+   "mul": 1.35,
+   "box": {
+    "offsetX": 0,
+    "offsetY": 10,
+    "w": 170,
+    "h": 100
+   },
+   "quake": {
+    "mul": 1.55,
+    "delay": 140,
+    "radius": 185,
+    "stun": 1200,
+    "lift": 160
+   },
+   "hitstop": 60,
+   "shake": 10
+  },
+  {
+   "id": "ult",
+   "name": "투신 강림: 패황 천공권",
+   "short": "천공권",
+   "lv": 30,
+   "mp": 55,
+   "cd": 23,
+   "startup": 110,
+   "active": 1120,
+   "recovery": 240,
+   "invulnerable": 1000,
+   "movement": {
+    "type": "dash",
+    "distance": 250,
+    "time": 110,
+    "afterimages": 4
+   },
+   "dash": {
+    "mul": 1,
+    "box": {
+     "offsetX": 0,
+     "offsetY": 0,
+     "w": 130,
+     "h": 95
+    }
+   },
+   "flurry": {
+    "mul": 0.48,
+    "hits": 6,
+    "interval": 65,
+    "first": 150,
+    "radius": 125
+   },
+   "final": {
+    "mul": 3.8,
+    "at": 680,
+    "box": {
+     "offsetX": 120,
+     "offsetY": -10,
+     "w": 245,
+     "h": 150
+    },
+    "knock": 280
+   },
+   "dim": 0.4,
+   "hitstop": 115,
+   "shake": 16
+  }
+ ]
+}

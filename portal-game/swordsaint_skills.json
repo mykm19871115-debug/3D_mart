@@ -1,0 +1,366 @@
+{
+ "_설명": "검성 수치. 시간은 ms, 거리는 px, 속도는 px/초, mul은 공격력 배수, cd는 초. lv는 해금 레벨, short는 버튼 글자",
+ "colors": {
+  "core": "#FFFFFF",
+  "main": "#67E8F9",
+  "aura": "#06B6D4",
+  "gold": "#EAB308"
+ },
+ "passive": {
+  "name": "어검술",
+  "count": 6,
+  "radiusX": 64,
+  "radiusY": 38,
+  "speed": 2.4,
+  "icd": 600,
+  "mul": 0.35,
+  "shotSpeed": 760,
+  "range": 620
+ },
+ "comboWindow": 700,
+ "combo": [
+  {
+   "name": "횡베기",
+   "mul": 0.9,
+   "startup": 70,
+   "active": 110,
+   "recovery": 140,
+   "box": {
+    "offsetX": 46,
+    "offsetY": -6,
+    "w": 98,
+    "h": 56
+   },
+   "knock": 60
+  },
+  {
+   "name": "역베기",
+   "mul": 1.05,
+   "startup": 70,
+   "active": 110,
+   "recovery": 150,
+   "box": {
+    "offsetX": 52,
+    "offsetY": -10,
+    "w": 110,
+    "h": 64
+   },
+   "knock": 80
+  },
+  {
+   "name": "검기 일도",
+   "mul": 1.4,
+   "startup": 100,
+   "active": 140,
+   "recovery": 220,
+   "box": {
+    "offsetX": 70,
+    "offsetY": -8,
+    "w": 152,
+    "h": 72
+   },
+   "knock": 180,
+   "wave": {
+    "speed": 640,
+    "range": 280
+   }
+  }
+ ],
+ "slots": [
+  {
+   "id": "combo",
+   "name": "쾌검 3연참",
+   "short": "공격",
+   "lv": 1,
+   "mp": 0,
+   "cd": 0
+  },
+  {
+   "id": "flash",
+   "name": "비검 일섬",
+   "short": "일섬",
+   "lv": 1,
+   "mp": 18,
+   "cd": 5,
+   "startup": 90,
+   "active": 180,
+   "recovery": 160,
+   "mul": 1.25,
+   "hits": 2,
+   "interval": 90,
+   "distance": 280,
+   "box": {
+    "offsetX": 140,
+    "offsetY": 0,
+    "w": 300,
+    "h": 72
+   },
+   "knock": 160,
+   "lift": 60,
+   "afterimages": 4,
+   "hitstop": 45,
+   "shake": 6
+  },
+  {
+   "id": "rain",
+   "name": "유성 검우",
+   "short": "검우",
+   "lv": 4,
+   "mp": 28,
+   "cd": 8,
+   "startup": 160,
+   "active": 760,
+   "recovery": 160,
+   "mul": 0.65,
+   "hits": 6,
+   "interval": 105,
+   "box": {
+    "offsetX": 180,
+    "offsetY": 10,
+    "w": 225,
+    "h": 120
+   },
+   "angle": 68,
+   "height": 260,
+   "stick": 380,
+   "slow": 0.3,
+   "slowTime": 2000,
+   "hitstop": 20,
+   "shake": 4
+  },
+  {
+   "id": "guard",
+   "name": "호신 검무진",
+   "short": "검무진",
+   "lv": 7,
+   "mp": 32,
+   "cd": 12,
+   "startup": 100,
+   "active": 0,
+   "recovery": 120,
+   "mul": 0.48,
+   "interval": 350,
+   "duration": 4000,
+   "radius": 115,
+   "spin": 4.5,
+   "reduce": 0.2
+  },
+  {
+   "id": "rise",
+   "name": "지검 승천",
+   "short": "지검",
+   "lv": 10,
+   "mp": 24,
+   "cd": 7,
+   "startup": 130,
+   "active": 400,
+   "recovery": 150,
+   "mul": 0.78,
+   "hits": 5,
+   "interval": 75,
+   "first": 78,
+   "step": 48,
+   "box": {
+    "offsetX": 0,
+    "offsetY": -22,
+    "w": 36,
+    "h": 165
+   },
+   "length": 155,
+   "stick": 320,
+   "airborne": 250,
+   "hitstop": 30,
+   "shake": 5
+  },
+  {
+   "id": "descend",
+   "name": "천검 강림",
+   "short": "천검",
+   "lv": 13,
+   "mp": 32,
+   "cd": 10,
+   "startup": 220,
+   "active": 180,
+   "recovery": 200,
+   "mul": 3.3,
+   "box": {
+    "offsetX": 190,
+    "offsetY": -50,
+    "w": 165,
+    "h": 220
+   },
+   "length": 240,
+   "width": 42,
+   "speed": 1500,
+   "stick": 550,
+   "airCrit": 30,
+   "slam": 260,
+   "hitstop": 70,
+   "shake": 11
+  },
+  {
+   "id": "barrage",
+   "name": "일제 비검",
+   "short": "비검",
+   "lv": 16,
+   "mp": 28,
+   "cd": 8.5,
+   "startup": 120,
+   "active": 480,
+   "recovery": 160,
+   "mul": 0.6,
+   "hits": 6,
+   "interval": 60,
+   "speed": 980,
+   "range": 470,
+   "spread": 64,
+   "box": {
+    "offsetX": 0,
+    "offsetY": 20,
+    "w": 48,
+    "h": 18
+   },
+   "knock": 38,
+   "hitstop": 15,
+   "shake": 4,
+   "homing": {
+    "search": 640,
+    "height": 430,
+    "chain": 420,
+    "life": 1500,
+    "turn": 9
+   }
+  },
+  {
+   "id": "moon",
+   "name": "발도: 반월검기",
+   "short": "반월",
+   "lv": 19,
+   "mp": 28,
+   "cd": 9,
+   "startup": 120,
+   "active": 200,
+   "recovery": 180,
+   "mul": 1.45,
+   "waves": 2,
+   "interval": 150,
+   "speed": 780,
+   "range": 480,
+   "box": {
+    "offsetX": 0,
+    "offsetY": 0,
+    "w": 44,
+    "h": 112
+   },
+   "ignoreDef": 0.25,
+   "knock": 60,
+   "hitstop": 20,
+   "shake": 3
+  },
+  {
+   "id": "prison",
+   "name": "검옥 낙하",
+   "short": "검옥",
+   "lv": 22,
+   "mp": 36,
+   "cd": 13.5,
+   "startup": 130,
+   "active": 860,
+   "recovery": 170,
+   "mul": 0.42,
+   "hits": 8,
+   "interval": 65,
+   "box": {
+    "offsetX": 200,
+    "offsetY": -10,
+    "w": 200,
+    "h": 140
+   },
+   "length": 130,
+   "hitstop": 10,
+   "shake": 2,
+   "finish": {
+    "mul": 1.75,
+    "delay": 280,
+    "box": {
+     "offsetX": 200,
+     "offsetY": -20,
+     "w": 210,
+     "h": 160
+    },
+    "lift": 155,
+    "hitstop": 50,
+    "shake": 7
+   }
+  },
+  {
+   "id": "converge",
+   "name": "사방 비검",
+   "short": "사방",
+   "lv": 26,
+   "mp": 35,
+   "cd": 13,
+   "startup": 180,
+   "active": 560,
+   "recovery": 180,
+   "mul": 0.55,
+   "hits": 5,
+   "interval": 70,
+   "offsetX": 200,
+   "offsetY": -36,
+   "radius": 145,
+   "ring": 165,
+   "swords": 8,
+   "speed": 1150,
+   "pull": 95,
+   "hitstop": 12,
+   "shake": 2,
+   "finish": {
+    "mul": 1.65,
+    "hitstop": 55,
+    "shake": 8
+   }
+  },
+  {
+   "id": "myriad",
+   "name": "만검귀종",
+   "short": "만검",
+   "lv": 30,
+   "mp": 60,
+   "cd": 28,
+   "startup": 320,
+   "active": 1350,
+   "recovery": 280,
+   "mul": 0.42,
+   "hits": 12,
+   "interval": 75,
+   "box": {
+    "offsetX": 230,
+    "offsetY": -10,
+    "w": 440,
+    "h": 170
+   },
+   "lift": 28,
+   "swords": 18,
+   "fan": 130,
+   "fanRadius": 115,
+   "dim": 0.45,
+   "finish": {
+    "mul": 3.5,
+    "delay": 180,
+    "length": 320,
+    "knock": 340,
+    "lift": 140,
+    "box": {
+     "offsetX": 240,
+     "offsetY": -14,
+     "w": 460,
+     "h": 175
+    },
+    "hitstop": 85,
+    "shake": 12,
+    "particles": 48
+   }
+  }
+ ]
+}
