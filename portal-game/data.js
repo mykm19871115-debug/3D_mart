@@ -36,7 +36,7 @@ const SK_META = [ // 해금 레벨, MP, 쿨타임(초), 배율, 타수
 
 const ZONES = [
   { name:'초록 평원', kind:'hill', sky:['#7fd0ff','#d9f6ff'], far:['#a9dcc0','#7cc48f','#58ab63'], top:'#6fce3f', top2:'#3f9a2c', soil:'#b9793f', soil2:'#8f5629',
-    mobs:[{n:'초록 슬라임',a:'slime',p:['#8be05a','leaf']},{n:'초원 토끼',a:'bunny',p:['#f6e6cf','#e79a6b']},{n:'숲 고블린',a:'goblin',p:['#7cc24a','#a8603a']},{n:'작은 늑대',a:'wolf',p:['#8a8a98','#ffe27a'],as:2}], boss:{n:'왕슬라임',a:'slime',p:['#5fc9e8','crown']} },
+    mobs:[{n:'초록 슬라임',a:'slime',p:['#8be05a','leaf']},{n:'초원 토끼',a:'bunny',p:['#f6e6cf','#e79a6b']},{n:'숲 고목령',a:'goblin',p:['#7cc24a','#a8603a']},{n:'작은 늑대',a:'wolf',p:['#8a8a98','#ffe27a'],as:2}], boss:{n:'왕슬라임',a:'slime',p:['#5fc9e8','crown']} },
   { name:'장승 숲', kind:'forest', sky:['#4e9c8f','#d2eebd'], far:['#6fae8b','#3f8264','#235a45'], top:'#58b04a', top2:'#2b7336', soil:'#7d5a3a', soil2:'#593c25',
     mobs:[{n:'숲의 정령',a:'spirit',p:['#6cd060','#48f0dc']},{n:'독버섯',a:'shroom',p:['#a35ae0','#a8f04a']},{n:'나무 골렘',a:'treant',p:['#a87546','#6fbf4b'],as:1}], boss:{n:'숲의 수호자',a:'treant',p:['#6d5138','#3f8f52'],} },
   { name:'파도 해안', kind:'sea', sky:['#4bb8f0','#fff1cf'], far:['#8fdcf0','#4fb7dd','#2b8fc4'], top:'#fbe3a3', top2:'#e0b566', soil:'#e9c583', soil2:'#c99a55',
