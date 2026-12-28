@@ -68,7 +68,7 @@ body.rot :is(#title,#road,#sl,#bl,#kw){touch-action:pan-x pan-y!important}
 #joy{position:absolute;left:calc(14px + var(--sl));bottom:calc(26px + var(--sb));width:138px;height:138px;border-radius:50%;background:url(assets/ui/ring.png) center/100% 100% no-repeat,radial-gradient(rgba(28,30,70,.62) 62%,transparent 64%);image-rendering:pixelated;touch-action:none}
 #joy i{position:absolute;left:39px;top:39px;width:60px;height:60px;border-radius:50%;background:url(assets/ui/ring.png) center/100% 100% no-repeat,radial-gradient(circle at 36% 30%,#fff2c4,#e2a540 60%,#a8641e 66%,transparent 67%)}
 #pad{position:absolute;right:calc(10px + var(--sr));bottom:calc(16px + var(--sb));width:206px;height:206px}
-#pad button{position:absolute;border-radius:50%;color:#fff;background:#28407a;touch-action:none;overflow:hidden;filter:drop-shadow(0 3px 0 rgba(42,23,48,.5));font-size:14px;line-height:1.05;text-shadow:0 1px 3px #000}
+#pad button{position:absolute;border-radius:50%;color:#fff;background:#28407a;touch-action:none;overflow:hidden;box-shadow:0 3px 0 rgba(42,23,48,.5);font-size:14px;line-height:1.05;text-shadow:0 1px 3px #000}
 #pad button canvas{position:absolute;inset:0;width:100%;height:100%}#pad button b{position:absolute;left:0;right:0;bottom:5px;font-size:13px}
 #pad button u{position:absolute;inset:0;background:rgba(10,14,40,.72);text-decoration:none;display:grid;place-items:center;font-size:19px}
 #pad button::after{content:'';position:absolute;inset:0;background:url(assets/ui/ring.png) center/100% 100% no-repeat;image-rendering:pixelated}#pad button.dn{transform:scale(.92);filter:brightness(1.25)}
