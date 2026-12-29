@@ -46,9 +46,11 @@ function zoneFiles(z){if(z.town)return TOWNFILES;const k=z.key;return(SCENE[k]?[
 const loadZone=(z,on,more=[])=>{const f=[...zoneFiles(z),...more];let n=0;return Promise.all(f.map(p=>img(p).ready.then(()=>on&&on(++n/f.length))))};
 // 몬스터 시트(8칸)를 장면과 피격용 흰색 장면으로 나눔
 // ── 큰 그림은 한 번만 풀어 그래픽 메모리에 올려 두고 계속 쓴다 (안드로이드에서 다시 푸느라 끊기는 것 방지)
+// 아이폰: 캔버스 메모리 한도가 있어 원본 그림을 그대로 쓴다 (사파리는 푼 그림을 알아서 보관)
+const IOS=/iP(hone|ad|od)/.test(navigator.userAgent)||navigator.platform=='MacIntel'&&navigator.maxTouchPoints>1;
 const HOT=new WeakMap(),DRAW0=CanvasRenderingContext2D.prototype.drawImage;
-function hotC(src,w,h){const c=cv(w,h),x=c.getContext('2d'),paint=()=>{if(c.width>1){x.globalCompositeOperation='copy';DRAW0.call(x,src(),0,0)}};paint();c.addEventListener('contextrestored',paint);return c}
-function hot(im){let c=HOT.get(im);if(!c&&im.complete&&im.naturalWidth){c=im.naturalWidth*im.naturalHeight>2e5?hotC(()=>im,im.naturalWidth,im.naturalHeight):im;HOT.set(im,c)}return c||im}
+function hotC(src,w,h){if(IOS){const c=cv(w,h),q=src();DRAW0.call(c.getContext('2d'),q,0,0);if(q instanceof HTMLCanvasElement)q.width=q.height=0;return c}const c=cv(w,h),x=c.getContext('2d'),paint=()=>{if(c.width>1){x.globalCompositeOperation='copy';DRAW0.call(x,src(),0,0)}};paint();c.addEventListener('contextrestored',paint);return c}
+function hot(im){if(IOS)return im;let c=HOT.get(im);if(!c&&im.complete&&im.naturalWidth){c=im.naturalWidth*im.naturalHeight>2e5?hotC(()=>im,im.naturalWidth,im.naturalHeight):im;HOT.set(im,c)}return c||im}
 CanvasRenderingContext2D.prototype.drawImage=function(im,...a){if(!im)return;return DRAW0.call(this,im instanceof HTMLImageElement?hot(im):im,...a)};
 // 떠난 지역의 그림은 메모리에서 내린다
 function dropZone(z){const keep=new Set(zoneFiles(z));for(const p in IMG){if(!/^(monsters|backgrounds\/(z\d|street)|tiles)\b/.test(p)||keep.has(p)||!IMG[p].ok)continue;const i=IMG[p].i;if(i instanceof HTMLCanvasElement)i.width=i.height=1;delete IMG[p]}for(const k in mobCache)if(!z.mobs||![...z.mobs,z.boss].some(m=>m.key==k))delete mobCache[k]}

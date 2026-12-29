@@ -29,6 +29,8 @@ function save(force){if(P0){P0.s.t=Date.now();SAVE.chars[P0.c.id]=ADM?{...P0.s,g
   if(s.exists){const d=JSON.parse(JSON.stringify(s.data()));for(const k in d.chars||{}){if(P0&&P0.c.id==k){if(d.chars[k].lv>P0.s.lv){Object.assign(P0.s,d.chars[k]);P0.s.eq=P0.s.eq||{w:null,a:null,r:null};P0.s.bag=P0.s.bag||[];P0.s.st=P0.s.st||{str:0,vit:0,luk:0};hud()}}else if(!SAVE.chars[k]||(d.chars[k].t||0)>(SAVE.chars[k].t||0))SAVE.chars[k]=d.chars[k]}if(!P0)titleUI()}cdoc=doc}catch(e){}})();
 addEventListener('pagehide',()=>P0&&save(true));document.addEventListener('visibilitychange',()=>{if(document.hidden&&P0)save(true)});
 
+// 아이폰은 손을 뗄 때 소리가 켜지고, 두 손가락 확대를 막아야 한다
+for(const e of['pointerup','touchend','click'])addEventListener(e,()=>AC&&AC.state!='running'&&au(),{passive:true});for(const e of['gesturestart','gesturechange'])document.addEventListener(e,e=>e.preventDefault(),{passive:false});
 // ── 소리
 let AC=null,mute=false,bgmT=0,bgmI=0;try{mute=localStorage.getItem(KEY+'m')=='1'}catch(e){}
 function au(){if(!AC)try{AC=new(window.AudioContext||webkitAudioContext)()}catch(e){}if(AC&&AC.state!='running')AC.resume().catch(()=>{})}
