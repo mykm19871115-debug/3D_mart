@@ -1120,7 +1120,7 @@ function step(dt){if(stopT>0){stopT-=dt;dt*=.3}T+=dt;const p=P0,z=M.z;flash=Math
   for(const f of fx){f.t=(f.t||0)+dt;f.k=Math.min(1,f.t/f.l);f.up?.(f,dt)}const en=fx.filter(f=>f.k>=1);fx=fx.filter(f=>f.k<1);en.forEach(f=>f.end?.());
   for(const q of parts){q.l-=dt;q.vy+=q.g*dt;q.x+=q.vx*dt;q.y+=q.vy*dt}parts=parts.filter(q=>q.l>0);for(const n of nums)if(n.h>0&&n.t>.11)n.h-=dt;else n.t+=dt;nums=nums.filter(n=>n.t<.95);
   for(const i of items){i.t+=dt;const d=Math.hypot(p.x-i.x,p.y-40-i.y);if(i.t>(i.k=='e'?i.it.q>3?1.5:.8:.55)&&d<(i.k=='e'&&!i.sk?66:170)&&!p.dead){i.x+=(p.x-i.x)*dt*11;i.y+=(p.y-40-i.y)*dt*11;i.vy=0;if(d<44){pickItem(i)}}else{i.vy+=1300*dt;const py=i.y;i.x+=i.vx*dt;i.y+=i.vy*dt;if(i.vy>0)for(const q of M.plats)if(py<=q.y-9&&i.y>=q.y-10&&i.x>q.x&&i.x<q.x+q.w){i.y=q.y-10;i.vy=0;i.vx=0}}}petStep(dt);items=items.filter(i=>i.t<(i.k=='e'&&i.t<98.5?90:40));
-  const cxT=p.aw&&p.aw.go?p.aw.cx:p.x;cam.x+=(cxT-cam.x)*(1-Math.exp(-dt*(p.aw?14:p.acd>AW.cd-6?9:26)));if(Math.abs(cxT-cam.x)<.4)cam.x=cxT;{const lim=GY/Z*(portrait?.46:.44);if(p.on||p.rope||-p.y-cam.y>lim+60||p.vy>420)cam.ty=Math.max(0,-p.y-lim+60);cam.y+=((cam.ty||0)-cam.y)*(1-Math.exp(-dt*11))}bgm(dt);
+  const cxT=p.aw&&p.aw.go?p.aw.cx:p.x;cam.x+=(cxT-cam.x)*(1-Math.exp(-dt*(p.aw?14:p.acd>AW.cd-6?9:26)));if(Math.abs(cxT-cam.x)<.4)cam.x=cxT;{const lim=GY/Z*(portrait?.46:.44);if(p.on||p.rope||-p.y-cam.y>lim+60||p.vy>420)cam.ty=Math.max(0,-p.y-lim+60);if(p.aw&&p.aw.go)cam.ty=Math.max(0,-p.aw.g);cam.y+=((cam.ty||0)-cam.y)*(1-Math.exp(-dt*11))}bgm(dt);
   if((hudT-=dt)<0){hudT=.1;hudFast()}if((svT-=dt)<0){svT=12;save()}}
 let hudT=0,svT=12;
 function eshot(x,y,a,v,dmg,c,r){shots.push({e:1,x,y,vx:Math.cos(a)*v,vy:Math.sin(a)*v,dmg,c,r,t:0,life:3})}
