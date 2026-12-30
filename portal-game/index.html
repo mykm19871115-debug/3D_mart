@@ -24,7 +24,7 @@ body{--vw:1vw}body.rot{position:fixed;left:0;top:0;transform-origin:0 0}body.r1{
 body.rot :is(#title,#road,#sl,#bl,#kw){touch-action:pan-x pan-y!important}
 .vb,.tb{min-height:44px;border:8px solid transparent;border-image:url(assets/ui/button_blue.png) 10 fill/12px;color:#fff;font-size:15px;line-height:1;padding:0 6px;white-space:nowrap;image-rendering:pixelated}body.port #lb{gap:4px}body.port #lb button{padding:0 2px}body.port.slim #lb{top:calc(124px + var(--st))}#title>.tb{position:absolute;width:auto;right:calc(8px + var(--sr));top:calc(58px + var(--st))}#title>.tb#ib{right:auto;left:calc(8px + var(--sl));top:calc(8px + var(--st))}body.land #title>.tb{right:auto;left:calc(8px + var(--sl))}body.land #title>.tb#ib{top:calc(108px + var(--st))}#title>.vb{position:absolute;right:calc(8px + var(--sr));top:calc(8px + var(--st));width:auto}body.land #title>.vb{right:auto;left:calc(8px + var(--sl))}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
-</style></head><body>
+</style><style>#pad,#rt,#pots{transition:opacity .16s}body.wcut #pad{opacity:.16}body.wcut:not(.port) #rt{opacity:.12}</style></head><body>
 <canvas id="c" aria-label="게임 화면"></canvas>
 
 <style>
