@@ -15,7 +15,7 @@ const CLASSES = [
     sk:[['쾌검 3연참','saint'],['비검 일섬','saint'],['유성 검우','saint'],['호신 검무진','saint'],['지검 승천','saint'],['천검 강림','saint'],['일제 비검','saint'],['발도: 반월검기','saint'],['검옥 낙하','saint'],['사방 비검','saint'],['만검귀종','saint']] },
   { id:'paladin', name:'대마검사', line:'마검사 계열', c1:'#ffd86b', c2:'#f0641c', g:'fire', cx:162, desc:'화염검과 방패를 든 단단한 기사',
     sk:[['화염 베기','slash'],['화염 파동','wave'],['대지강타','nova',{r:240}],['태양의 심판','pillars',{n:11,both:1,big:1}]] },
-  { id:'demon', name:'검마', line:'마검사 계열', c1:'#ff6a78', c2:'#a3121f', g:'shadow', cx:162, desc:'피의 마검으로 파고들어 출혈을 쌓고 터뜨리는 암흑기사',
+  { id:'demon', name:'검마', line:'마검사 계열', c1:'#ff6a78', c2:'#a3121f', g:'shadow', cx:162, desc:'피의 마검으로 파고들어 출혈을 쌓고 터뜨리는 여검사',
     sk:[['혈검 3연참','saint'],['혈영 일섬','saint'],['혈무 습격','saint'],['선혈 승천참','saint'],['혈성 낙하참','saint'],['혈쇄 강탈','saint'],['진홍 선풍참','saint'],['혈지검: 가시폭발','saint'],['혈폭 연참: 만개','saint'],['혈월 대참격','saint'],['혈마강림: 진홍의 심판','saint']] },
   { id:'shaman', name:'주술사', line:'주술사 계열', c1:'#c8fff0', c2:'#3f9f7c', g:'wind', cx:160, desc:'바람과 대지의 정령을 부르는 주술사',
     sk:[['바람 정령탄','bolt'],['치유의 손길','vortex'],['정화','orbit',{n:4}],['대지의 분노','pillars',{n:12,both:1,big:1,g:'rock'}]] },
